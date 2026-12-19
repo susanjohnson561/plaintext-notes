@@ -15,10 +15,10 @@ notes add "remember the milk"
 notes search milk
 ```
 
+## Why plain text
+
+Notes should outlive the app that wrote them. Everything here stays in a single directory, so the files work with any editor and survive a reinstall.
+
 ## Status
 
 Early prototype; the CLI and storage format may change.
-
-## Notes
-
-Everything stays in a single directory, so the files work with any editor.
