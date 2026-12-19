@@ -1,2 +1,20 @@
 # plaintext-notes
-A tiny Markdown notebook for terminal-first writing
+
+A small command-line notes tool for people who think in Markdown.
+
+## Features
+
+- Plain `.md` files, no database
+- Instant full-text search
+- Tags and backlinks
+
+## Usage
+
+```bash
+notes add "remember the milk"
+notes search milk
+```
+
+## Status
+
+Early prototype; the CLI and storage format may change.
