@@ -18,3 +18,7 @@ notes search milk
 ## Status
 
 Early prototype; the CLI and storage format may change.
+
+## Notes
+
+Everything stays in a single directory, so the files work with any editor.
